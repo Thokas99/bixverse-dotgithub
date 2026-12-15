@@ -28,9 +28,10 @@ Rust crates with Python wiring.
 | [cnv-sc-rs](https://github.com/bixverse/cnv-sc-rs) | Copy number variation calling in single cell tumour data |
 | [evoc-rs](https://github.com/bixverse/evoc-rs) | EVoC clustering |
 | [node2vec-rs](https://github.com/bixverse/node2vec-rs) | node2vec on CPU or via Burn |
+| [milk-rs](https://github.com/bixverse/milk-rs) | MILK: recursive greedy radius-cover clustering of cells into a tree |
 
 ```
-uv pip install bixverse # or scbix, ann-search, manifolds-rs
+uv pip install bixverse # or scbix, ann-search, manifolds-rs, milk-rs
 ```
 
 ## R
@@ -59,6 +60,16 @@ Pure Rust crates.
 | [sanity-sc-rs](https://github.com/bixverse/sanity-sc-rs) | Clean room port of Sanity |
 | [splatter-sc](https://github.com/bixverse/splatter-sc) | Splatter as a small binary, for simulating single cell data |
 | [cubecl-utils-rs](https://github.com/bixverse/cubecl-utils-rs) | Utilities for cubecl kernel development |
+
+## Agent skills
+
+[skills](https://github.com/bixverse/skills) mirrors the agent skills that ship
+with the packages, so Claude Code, Codex and friends use the real API instead of
+guessing at it.
+
+```sh
+npx skills add bixverse/skills
+```
 
 Benchmarks against other single cell suites live in
 [single-cell-benchmark](https://github.com/GregorLueg/single-cell-benchmark).
