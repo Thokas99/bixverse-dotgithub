@@ -9,7 +9,7 @@
 
 Computational biology and bioinformatics methods, (re)written in Rust and served
 to R and Python. Single cell, bulk transcriptomics, enrichment, networks,
-embeddings, nearest neighbour search. Analyse a million cells on a laptop
+embeddings, nearest neighbour search. Analyse millions of cells on a laptop
 (fast). Where a GPU pays off, the kernels are written in cubecl on top of
 `wgpu`, so they run on Metal, Vulkan or DX12 alike.
 
